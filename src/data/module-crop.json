@@ -1,0 +1,31 @@
+{
+  "id": "crop-yield",
+  "title": "Crop Yield Percentage Calculator",
+  "description": "Calculate the yield percentage of paddy crops based on input parameters.",
+  "problem": "Calculate yield percentage for 100kg of paddy with 20% moisture content and 15% impurities.",
+  "steps": [
+    {
+      "instruction": "Determine the total weight of the paddy",
+      "hint": "This is given as 100kg in the problem statement"
+    },
+    {
+      "instruction": "Calculate the moisture content weight",
+      "hint": "Multiply total weight by moisture percentage (100kg * 20% = 20kg)"
+    },
+    {
+      "instruction": "Calculate the impurities weight",
+      "hint": "Multiply total weight by impurities percentage (100kg * 15% = 15kg)"
+    },
+    {
+      "instruction": "Calculate the net usable weight",
+      "hint": "Subtract moisture and impurities from total weight (100kg - 20kg - 15kg = 65kg)"
+    },
+    {
+      "instruction": "Calculate the yield percentage",
+      "hint": "Divide net usable weight by total weight and multiply by 100 (65kg / 100kg * 100 = 65%)"
+    }
+  ],
+  "correctAnswer": 65,
+  "regions": ["North India", "Punjab", "Haryana"],
+  "animation": "water-cycle.json"
+}
